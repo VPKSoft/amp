@@ -1,7 +1,7 @@
 # amp#
 A music player for common audio formats with a simple and intuitive GUI.
 
-**SEE**: A multi-platform version is currently under development, which can be found at: [amp-multi](https://github.com/VPKSoft/amp-multi).
+⚠️ This repository has been archived in favor to new implementation of amp# [amp-sharp](https://github.com/VPKSoft/amp-sharp) ⚠️
 
 ## Screenshots
 *White theme*
