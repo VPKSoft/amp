@@ -1,7 +1,7 @@
 # amp#
 A music player for common audio formats with a simple and intuitive GUI.
 
-⚠️ This repository has been archived in favor to new implementation of amp# [amp-sharp](https://github.com/VPKSoft/amp-sharp) ⚠️
+⚠️ This repository has been archived in favor to new implementation of [amp#](https://github.com/VPKSoft/amp-sharp) ⚠️
 
 ## Screenshots
 *White theme*
